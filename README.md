@@ -17,20 +17,23 @@ This repository records implementations, experiments, paper notes, and independe
 
 ## Repository structure
 
-```text
-AI-Agent-Learning-Journey/
-├── 01-deep-learning/
-│   ├── 01-single-neuron-regression/
-│   └── 02-mlp-from-scratch/
-├── 02-large-language-models/
-│   ├── 00-language-model/
-│   ├── 01-tokenization/
-│   └── 02-embedding/
-├── learning-log/
-├── resources/
-├── requirements.txt
-└── README.md
-```
+    AI-Agent-Learning-Journey/
+    ├── 01-deep-learning/
+    │   ├── 01-single-neuron-regression/
+    │   └── 02-mlp-from-scratch/
+    ├── 02-large-language-models/
+    │   ├── 00-language-model/
+    │   ├── 01-tokenization/
+    │   ├── 02-embedding/
+    │   └── 03-attention/
+    │       ├── README.md
+    │       └── 01-self-attention/
+    │           ├── main.py
+    │           └── test_attention.py
+    ├── learning-log/
+    ├── resources/
+    ├── requirements.txt
+    └── README.md
 
 ## Environment
 
@@ -38,18 +41,24 @@ Recommended: Python 3.12 (64-bit).
 
 Create and activate a virtual environment:
 
-```bash
-py -3.12 -m venv .venv
-.venv\Scripts\activate
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
+    py -3.12 -m venv .venv
+    .venv\Scripts\activate
+    python -m pip install --upgrade pip
+    pip install -r requirements.txt
 
-Run the first experiment:
+## Run experiments
 
-```bash
-python 01-deep-learning/01-single-neuron-regression/main.py
-```
+Run commands from the repository root.
+
+    python 01-deep-learning/01-single-neuron-regression/main.py
+    python 02-large-language-models/00-language-model/main.py
+    python 02-large-language-models/01-tokenization/main.py
+    python 02-large-language-models/02-embedding/main.py
+    python 02-large-language-models/03-attention/01-self-attention/main.py
+
+Run attention tests:
+
+    python -m pytest 02-large-language-models/03-attention/01-self-attention/test_attention.py -q
 
 ## Working principles
 
@@ -66,9 +75,14 @@ python 01-deep-learning/01-single-neuron-regression/main.py
 - [ ] Implement gradient descent manually with NumPy.
 - [ ] Build a multilayer perceptron from scratch.
 - [ ] Reimplement the model with PyTorch and compare results.
+- [x] Study next-token prediction, tokenization and embeddings.
+- [x] Study the foundations of scaled dot-product attention and causal masking.
+- [ ] Run and verify the attention implementation locally.
+- [ ] Study a complete Transformer block and implement it.
 
-## Stage 02 — LLM foundations
+## Stage 02 learning logs
 
-[Current study tasks and examples](02-large-language-models/README.md) · [2026-12-01 learning log](learning-log/2026-12-01.md)
+- [2026-12-01 — LLM Foundations](learning-log/2026-12-01.md)
+- [2026-12-02 — Attention and Transformer](learning-log/2026-12-02.md)
 
-Stage 01 MLP and PyTorch practice remain pending while Stage 02 study begins.
+Stage 01 MLP and PyTorch practice remain pending while Stage 02 study proceeds.
