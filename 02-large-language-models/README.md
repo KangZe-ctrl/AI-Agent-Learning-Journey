@@ -53,3 +53,9 @@ The first language-model example is a count-based bigram model, not a neural LLM
 The attention example is a NumPy forward-pass teaching implementation, not a complete or trained GPT. It omits batching, dropout, residual connections, layer normalization and the feed-forward network. Its projection matrices are randomly initialized and fixed during the demo.
 
 Stage 01 MLP and PyTorch comparison remain pending.
+
+## Session 03 — 2026-12-03: Transformer Block
+
+[Guide and run commands](04-transformer/README.md) · [Learning log](../learning-log/2026-12-03.md).
+
+NumPy forward pass with causal multi-head attention, FFN, residual connections, LayerNorm, Pre-Norm/Post-Norm and vocabulary projection. Five tests passed in a separate environment; learner execution pending.
