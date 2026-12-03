@@ -1,21 +1,27 @@
 # Week 04 — Classification and ensembles
 
-## Review and theory
-Logistic regression, KNN, SVM, decision trees, random forests, boosting, precision, recall, F1, ROC-AUC.
+## 1. 复习与学习目标 (Review)
+逻辑回归、KNN、SVM、树、随机森林、Boosting。
 
-## Implementation
-Run from the repository root:
+## 2. 核心公式与原理 (Theory)
+$p=\sigma(w^Tx+b)$；$F_1=2PR/(P+R)$；ROC-AUC 衡量正负样本的排序区分能力。随机森林用随机采样与特征子集，Boosting 逐步拟合误差。
 
-    python 03-machine-learning/02-classification/main.py
+## 3. 源代码与手算 (Implementation)
+在仓库根目录运行：
 
-Read the implementation line by line, predict shapes and outputs before running, and trace the equations. The lab is a small reproducible example, not a production model.
+    python run_curriculum.py --week 4
 
-## Experiments and assessment
-Compare validation metrics with stratified splits; inspect a confusion matrix.
+或直接运行本目录的 main.py。先预测形状、输出和参数变化，再阅读代码中的变量，推导一次关键计算。示例使用小规模教学数据，不是生产模型。
 
-- [ ] Explain the inputs, parameters and outputs.
-- [ ] Run the starter and save actual results.
-- [ ] Modify a parameter and explain the observed difference.
-- [ ] Record questions and a short derivation in the dated learning log.
+## 4. 对照实验 (Experiments)
+查看混淆矩阵，改变分类阈值并比较 precision/recall；在 Pipeline 中拟合标准化器以避免数据泄漏。
 
-Status: starter prepared; learner execution not yet recorded.
+## 5. 知识验收 (Assessment)
+SVM margin 和逻辑回归概率有什么差别？为什么准确率在不平衡数据上可能误导？
+
+- [ ] 独立解释数学原理与代码。
+- [ ] 运行实验并记录实际输出。
+- [ ] 修改参数并分析结果。
+- [ ] 在 learning-log 中保存自己的推导、问题和观察。
+
+状态：课程与 starter code 已准备；尚未登记学习者实际完成情况。完整课程将在学习时展开。

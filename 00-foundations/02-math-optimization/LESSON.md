@@ -1,21 +1,27 @@
-# Week 02 — Linear algebra, probability and optimization
+# Week 02 — Math and optimization
 
-## Review and theory
-Eigenvalues, expected value, variance, Bayes rule, finite differences and gradient descent.
+## 1. 复习与学习目标 (Review)
+向量、矩阵、特征分解、期望、方差、Bayes 和梯度。
 
-## Implementation
-Run from the repository root:
+## 2. 核心公式与原理 (Theory)
+$Av=\lambda v$；$E[X]=\mu$；$\operatorname{Var}(X)=E[(X-\mu)^2]$；$P(A|B)=P(B|A)P(A)/P(B)$；中心差分 $\partial_i L\approx[L(w+\epsilon e_i)-L(w-\epsilon e_i)]/(2\epsilon)$。
 
-    python 00-foundations/02-math-optimization/main.py
+## 3. 源代码与手算 (Implementation)
+在仓库根目录运行：
 
-Read the implementation line by line, predict shapes and outputs before running, and trace the equations. The lab is a small reproducible example, not a production model.
+    python run_curriculum.py --week 2
 
-## Experiments and assessment
-Compare empirical and theoretical Gaussian moments; check a gradient numerically.
+或直接运行本目录的 main.py。先预测形状、输出和参数变化，再阅读代码中的变量，推导一次关键计算。示例使用小规模教学数据，不是生产模型。
 
-- [ ] Explain the inputs, parameters and outputs.
-- [ ] Run the starter and save actual results.
-- [ ] Modify a parameter and explain the observed difference.
-- [ ] Record questions and a short derivation in the dated learning log.
+## 4. 对照实验 (Experiments)
+推导平方误差梯度 $2(w-3)$；改变步长 0.1 到 1.1 并解释震荡或发散；比较有限样本均值与理论值。
 
-Status: starter prepared; learner execution not yet recorded.
+## 5. 知识验收 (Assessment)
+梯度是更新量吗？为何差分步长过小也可能引入数值误差？
+
+- [ ] 独立解释数学原理与代码。
+- [ ] 运行实验并记录实际输出。
+- [ ] 修改参数并分析结果。
+- [ ] 在 learning-log 中保存自己的推导、问题和观察。
+
+状态：课程与 starter code 已准备；尚未登记学习者实际完成情况。完整课程将在学习时展开。

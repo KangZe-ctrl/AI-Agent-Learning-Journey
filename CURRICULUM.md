@@ -52,3 +52,7 @@ Install only the dependencies needed for your current lab. For the full starter 
 ## Scope
 
 36 weekly units are a structured overview, not an exhaustive implementation of every modern algorithm. For instance, the GNN attention example is dot-product message passing rather than the original GAT additive scoring; the LoRA exercise is a toy linear classifier and DPO arithmetic example rather than real LLM fine-tuning; the multi-agent examples are deterministic workflows rather than live LLM agents. Advanced topics (real speech models, UMAP, QLoRA, RLHF, distributed training, Docker deployment, production security) require dedicated follow-up lessons and experiments. No tests or learner results are claimed before execution.
+
+## Lesson format
+
+Each LESSON.md includes Chinese explanations, English technical vocabulary, key equations, a reproducible run command, specific modification experiments, and assessment questions. Run `python run_curriculum.py --all` to actually execute all 36 scripts after installing dependencies. A successful script exit is not proof of scientific correctness or learning mastery.

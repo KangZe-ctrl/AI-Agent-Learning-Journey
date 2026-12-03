@@ -1,5 +1,6 @@
 """Run one curriculum lab or list all. No implicit installation or network calls."""
 import argparse
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -48,11 +49,26 @@ def main():
     group=p.add_mutually_exclusive_group(required=True)
     group.add_argument("--list",action="store_true")
     group.add_argument("--week",type=int,choices=range(1,len(LABS)+1))
+    group.add_argument("--all",action="store_true",help="Run all 36 labs and report actual exit status")
     args=p.parse_args()
     if args.list:
         for i,lab in enumerate(LABS,1): print(f"{i:02d} {lab}")
         return
     root=Path(__file__).resolve().parent
+    if args.all:
+        env={**os.environ,"OMP_NUM_THREADS":"1","MKL_NUM_THREADS":"1","OPENBLAS_NUM_THREADS":"1"}
+        failed=[]
+        for i,lab in enumerate(LABS,1):
+            print(f"\n=== Week {i:02d}: {lab} ===",flush=True)
+            try:
+                result=subprocess.run([sys.executable,str(root/lab/"main.py")],cwd=root,env=env,timeout=180)
+                status=result.returncode
+            except subprocess.TimeoutExpired:
+                status="timeout"
+            if status!=0: failed.append((i,status))
+        print(f"\nActual exit status: {len(LABS)-len(failed)}/{len(LABS)} scripts exited successfully")
+        if failed: print("Failed or timed out:",failed)
+        raise SystemExit(bool(failed))
     script=root/LABS[args.week-1]/"main.py"
     raise SystemExit(subprocess.call([sys.executable,str(script)],cwd=root))
 

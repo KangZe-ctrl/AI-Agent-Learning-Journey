@@ -4,7 +4,11 @@ A hands-on learning journey from deep learning fundamentals to large language mo
 
 This repository records implementations, experiments, paper notes, and independent projects. The goal is to understand the ideas by building them, testing them, and documenting what is learned.
 
-## Learning roadmap
+## Course index
+
+Start here: [36-week curriculum and lesson notes](CURRICULUM.md). Each unit has key formulas, a Python lab and a study checklist. The original structure below records the initial learning stages.
+
+## Original learning roadmap
 
 | Stage | Topics | Status |
 |---|---|---|
@@ -103,3 +107,5 @@ The code is prepared ahead of study; it is not evidence of learner completion. T
 
     python run_curriculum.py --list
     python run_curriculum.py --week 15
+
+Run the entire starter suite and inspect actual results: `python run_curriculum.py --all`.

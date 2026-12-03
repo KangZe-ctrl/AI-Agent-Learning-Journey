@@ -1,21 +1,27 @@
-# Week 13 — Vision Transformer and patch embeddings
+# Week 13 — Vision Transformer
 
-## Review and theory
-Image patches, learned positions, class token, encoder attention.
+## 1. 复习与学习目标 (Review)
+Patch embedding、位置编码、class token 与 Transformer encoder。
 
-## Implementation
-Run from the repository root:
+## 2. 核心公式与原理 (Theory)
+对于 $H\times W$ 图像和 $P\times P$ 非重叠 patch（整除），token 数 $N=HW/P^2$；注意力分数矩阵大小为 $N\times N$（若含 CLS 则 N+1）。
 
-    python 04-neural-architectures/04-vision-transformer/main.py
+## 3. 源代码与手算 (Implementation)
+在仓库根目录运行：
 
-Read the implementation line by line, predict shapes and outputs before running, and trace the equations. The lab is a small reproducible example, not a production model.
+    python run_curriculum.py --week 13
 
-## Experiments and assessment
-Inspect patch tensor shapes and compare convolutional vs patch-based processing.
+或直接运行本目录的 main.py。先预测形状、输出和参数变化，再阅读代码中的变量，推导一次关键计算。示例使用小规模教学数据，不是生产模型。
 
-- [ ] Explain the inputs, parameters and outputs.
-- [ ] Run the starter and save actual results.
-- [ ] Modify a parameter and explain the observed difference.
-- [ ] Record questions and a short derivation in the dated learning log.
+## 4. 对照实验 (Experiments)
+改变 patch size 并同步修改 positional embedding；估算注意力矩阵规模。
 
-Status: starter prepared; learner execution not yet recorded.
+## 5. 知识验收 (Assessment)
+ViT 和 CNN 如何引入空间结构？为什么 patch 大小影响计算量？
+
+- [ ] 独立解释数学原理与代码。
+- [ ] 运行实验并记录实际输出。
+- [ ] 修改参数并分析结果。
+- [ ] 在 learning-log 中保存自己的推导、问题和观察。
+
+状态：课程与 starter code 已准备；尚未登记学习者实际完成情况。完整课程将在学习时展开。
