@@ -86,3 +86,11 @@ Run attention tests:
 - [2026-12-02 — Attention and Transformer](learning-log/2026-12-02.md)
 
 Stage 01 MLP and PyTorch practice remain pending while Stage 02 study proceeds.
+
+## Expanded curriculum and Day 03
+
+[Comprehensive AI learning roadmap](resources/comprehensive-roadmap.md) — academic research is the final capstone, not the limit of the curriculum.
+
+- [2026-12-03 — Transformer Block](learning-log/2026-12-03.md)
+- [NumPy Transformer Block and tests](02-large-language-models/04-transformer/README.md)
+
