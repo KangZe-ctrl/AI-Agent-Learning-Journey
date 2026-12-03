@@ -94,3 +94,12 @@ Stage 01 MLP and PyTorch practice remain pending while Stage 02 study proceeds.
 - [2026-12-03 — Transformer Block](learning-log/2026-12-03.md)
 - [NumPy Transformer Block and tests](02-large-language-models/04-transformer/README.md)
 
+
+## Prewritten curriculum library
+
+[36 weekly starter labs and course index](CURRICULUM.md) · [Expanded learning roadmap](resources/comprehensive-roadmap.md)
+
+The code is prepared ahead of study; it is not evidence of learner completion. The final Academic Research Agent is intended for a separate repository. Historical directories and logs are retained.
+
+    python run_curriculum.py --list
+    python run_curriculum.py --week 15
